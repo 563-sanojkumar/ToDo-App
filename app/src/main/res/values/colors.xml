@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="priority_high">#EF5350</color>
+    <color name="priority_medium">#FF9F43</color>
+    <color name="priority_low">#4CAF50</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="nature_orange">#E8945A</color>
+    <color name="nature_green">#88FFAA</color>
+    <color name="overlay_dark">#99000000</color>
+</resources>
